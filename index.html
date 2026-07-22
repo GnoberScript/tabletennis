@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081510">
+  <title>Gohan's Table Tennis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Neon Table Tennis home">
+        <span class="brand-mark">G</span>
+        <span>Gohan's<br><b>TABLE TENNIS</b></span>
+      </a>
+      <div class="round-label">FIRST TO <b>11</b> · WIN BY 2</div>
+      <button class="icon-button" id="soundButton" aria-label="Toggle sound" title="Toggle sound">
+        <span id="soundIcon">♪</span>
+      </button>
+    </header>
+
+    <section class="game-stage" aria-label="3D table tennis game">
+      <canvas id="gameCanvas" width="1100" height="700"></canvas>
+
+      <div class="scoreboard" aria-live="polite">
+        <div class="player player-you">
+          <span class="player-name">YOU</span>
+          <strong id="playerScore">0</strong>
+        </div>
+        <span class="score-divider">:</span>
+        <div class="player player-cpu">
+          <strong id="cpuScore">0</strong>
+          <span class="player-name">CPU</span>
+        </div>
+      </div>
+
+      <div class="message-panel" id="messagePanel">
+        <p class="eyebrow" id="messageEyebrow">ARCADE MATCH</p>
+        <h1 id="messageTitle">READY?</h1>
+        <p id="messageBody">Move your paddle and return the ball.<br>First to 11, win by 2.</p>
+        <button class="primary-button" id="startButton">START MATCH <span>→</span></button>
+      </div>
+
+      <div class="point-callout" id="pointCallout" aria-live="assertive"></div>
+    </section>
+
+    <footer class="controls">
+      <div class="control-group">
+        <span class="control-label">MOVE</span>
+        <span class="key">A</span><span class="key">D</span>
+        <span class="or">OR</span>
+        <span class="key key-wide">←</span><span class="key key-wide">→</span>
+      </div>
+      <p>Mouse &amp; touch supported</p>
+      <div class="control-group">
+        <span class="key">P</span><span class="control-label">PAUSE</span>
+      </div>
+    </footer>
+  </main>
+  <script src="./pong.js"></script>
+</body>
+</html>
